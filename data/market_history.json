@@ -1,0 +1,1601 @@
+[
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2020-02-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "99.120000",
+        "energy_ttc": "0.154600"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "121.200000",
+        "energy_ttc": "0.154600"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "143.640000",
+        "energy_ttc": "0.158700"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "187.440000",
+        "energy_ttc": "0.158700"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "210.720000",
+        "energy_ttc": "0.158700"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "262.080000",
+        "energy_ttc": "0.158700"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "310.800000",
+        "energy_ttc": "0.158700"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "355.920000",
+        "energy_ttc": "0.158700"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2020-08-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "103.080000",
+        "energy_ttc": "0.155700"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "127.920000",
+        "energy_ttc": "0.155700"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "152.640000",
+        "energy_ttc": "0.159700"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "201.480000",
+        "energy_ttc": "0.159700"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "energy_ttc": "0.159700"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "energy_ttc": "0.159700"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "energy_ttc": "0.159700"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "energy_ttc": "0.159700"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2021-02-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "102.360000",
+        "energy_ttc": "0.158200"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "127.200000",
+        "energy_ttc": "0.158200"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "152.040000",
+        "energy_ttc": "0.163000"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "201.480000",
+        "energy_ttc": "0.163000"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "225.360000",
+        "energy_ttc": "0.163000"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "279.000000",
+        "energy_ttc": "0.163000"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "335.160000",
+        "energy_ttc": "0.163000"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "377.440000",
+        "energy_ttc": "0.163000"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2021-08-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "energy_ttc": "0.155800"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "137.640000",
+        "energy_ttc": "0.155800"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "171.240000",
+        "energy_ttc": "0.160500"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "energy_ttc": "0.160500"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "energy_ttc": "0.160500"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "energy_ttc": "0.160500"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "energy_ttc": "0.160500"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "energy_ttc": "0.160500"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2022-02-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "103.440000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "136.080000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "169.920000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "236.280000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "269.640000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "407.040000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "476.280000",
+        "energy_ttc": "0.174000"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2022-08-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "103.800000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "136.320000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "170.160000",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "energy_ttc": "0.174000"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "energy_ttc": "0.174000"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2023-02-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "109.560000",
+        "energy_ttc": "0.206200"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "143.160000",
+        "energy_ttc": "0.206200"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "178.320000",
+        "energy_ttc": "0.206200"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "250.040000",
+        "energy_ttc": "0.206200"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "284.840000",
+        "energy_ttc": "0.206200"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "357.840000",
+        "energy_ttc": "0.206200"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "429.960000",
+        "energy_ttc": "0.206200"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "500.520000",
+        "energy_ttc": "0.206200"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2023-08-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "113.640000",
+        "energy_ttc": "0.227600"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "149.280000",
+        "energy_ttc": "0.227600"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "187.560000",
+        "energy_ttc": "0.227600"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "263.040000",
+        "energy_ttc": "0.227600"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "299.040000",
+        "energy_ttc": "0.227600"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "379.200000",
+        "energy_ttc": "0.227600"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "447.480000",
+        "energy_ttc": "0.227600"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "535.920000",
+        "energy_ttc": "0.227600"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2024-02-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "115.560000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "151.120000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "189.480000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "264.840000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "301.080000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "381.120000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "449.280000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "537.840000",
+        "energy_ttc": "0.251600"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2024-08-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "115.560000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "151.120000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "189.480000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "264.840000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "301.080000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "381.120000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "449.280000",
+        "energy_ttc": "0.251600"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "537.840000",
+        "energy_ttc": "0.251600"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2025-02-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "124.920000",
+        "energy_ttc": "0.201600"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "164.640000",
+        "energy_ttc": "0.201600"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "207.240000",
+        "energy_ttc": "0.201600"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "290.400000",
+        "energy_ttc": "0.201600"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "328.680000",
+        "energy_ttc": "0.201600"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "416.160000",
+        "energy_ttc": "0.201600"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "503.880000",
+        "energy_ttc": "0.201600"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "580.680000",
+        "energy_ttc": "0.201600"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2025-08-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "140.760000",
+        "energy_ttc": "0.195200"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "185.640000",
+        "energy_ttc": "0.195200"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "232.680000",
+        "energy_ttc": "0.195200"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "324.720000",
+        "energy_ttc": "0.195200"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "369.120000",
+        "energy_ttc": "0.195200"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "465.480000",
+        "energy_ttc": "0.195200"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "557.280000",
+        "energy_ttc": "0.195200"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "651.480000",
+        "energy_ttc": "0.195200"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2026-02-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "144.360000",
+        "energy_ttc": "0.194000"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "187.800000",
+        "energy_ttc": "0.194000"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "234.720000",
+        "energy_ttc": "0.192700"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "322.080000",
+        "energy_ttc": "0.192700"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "365.880000",
+        "energy_ttc": "0.192700"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "458.880000",
+        "energy_ttc": "0.192700"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "544.440000",
+        "energy_ttc": "0.192700"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "630.480000",
+        "energy_ttc": "0.192700"
+      }
+    ]
+  },
+  {
+    "kind": "TRVe",
+    "name": "TRVe",
+    "date": "2026-08-01",
+    "source": "",
+    "import_file": "trve.csv",
+    "rows": [
+      {
+        "option": "Base",
+        "dimension": "3",
+        "abo_ttc": "145.560000",
+        "energy_ttc": "0.200100"
+      },
+      {
+        "option": "Base",
+        "dimension": "6",
+        "abo_ttc": "190.320000",
+        "energy_ttc": "0.200100"
+      },
+      {
+        "option": "Base",
+        "dimension": "9",
+        "abo_ttc": "238.560000",
+        "energy_ttc": "0.198500"
+      },
+      {
+        "option": "Base",
+        "dimension": "15",
+        "abo_ttc": "328.800000",
+        "energy_ttc": "0.198500"
+      },
+      {
+        "option": "Base",
+        "dimension": "18",
+        "abo_ttc": "373.680000",
+        "energy_ttc": "0.198500"
+      },
+      {
+        "option": "Base",
+        "dimension": "24",
+        "abo_ttc": "469.680000",
+        "energy_ttc": "0.198500"
+      },
+      {
+        "option": "Base",
+        "dimension": "30",
+        "abo_ttc": "557.640000",
+        "energy_ttc": "0.198500"
+      },
+      {
+        "option": "Base",
+        "dimension": "36",
+        "abo_ttc": "646.560000",
+        "energy_ttc": "0.198500"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2023-06-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "100.580000",
+        "avg_ttc": "0.116200"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "249.480000",
+        "avg_ttc": "0.094460"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2023-07-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.104880"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.081950"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2023-08-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.107000"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.084060"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2023-09-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.105120"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.082180"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2023-10-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.116170"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.093240"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2023-11-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.120770"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.097840"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2023-12-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.126990"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.104060"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-01-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.132440"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.109500"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-02-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.121440"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.098510"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-03-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.115850"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.092910"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-04-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.109140"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.087920"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-05-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.110610"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.089400"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-06-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "102.940000",
+        "avg_ttc": "0.112610"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "257.180000",
+        "avg_ttc": "0.091400"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-07-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.131590"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.102610"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-08-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.133930"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.104950"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-09-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.132610"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.103630"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-10-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.139600"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.110620"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-11-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.138300"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.109320"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2024-12-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.141350"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.112370"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-01-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.147430"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.118450"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-02-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.147750"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.118770"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-03-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.150400"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.121420"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-04-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.153050"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.124120"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-05-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.145120"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.116190"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-06-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "114.300000",
+        "avg_ttc": "0.138960"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "277.430000",
+        "avg_ttc": "0.110030"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-07-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "117.930000",
+        "avg_ttc": "0.139700"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "290.830000",
+        "avg_ttc": "0.108520"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-08-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "134.140000",
+        "avg_ttc": "0.139200"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "330.800000",
+        "avg_ttc": "0.108010"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-09-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "134.140000",
+        "avg_ttc": "0.136590"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "330.800000",
+        "avg_ttc": "0.105400"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-10-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "134.140000",
+        "avg_ttc": "0.134550"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "330.800000",
+        "avg_ttc": "0.103370"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-11-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "134.140000",
+        "avg_ttc": "0.134640"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "330.800000",
+        "avg_ttc": "0.103450"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2025-12-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "134.140000",
+        "avg_ttc": "0.134010"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "330.800000",
+        "avg_ttc": "0.102820"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-01-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "147.240000",
+        "avg_ttc": "0.132490"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "343.900000",
+        "avg_ttc": "0.101920"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-02-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "147.240000",
+        "avg_ttc": "0.130430"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "343.900000",
+        "avg_ttc": "0.099830"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-03-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "147.240000",
+        "avg_ttc": "0.135690"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "343.900000",
+        "avg_ttc": "0.105140"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-04-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "147.240000",
+        "avg_ttc": "0.134880"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "343.900000",
+        "avg_ttc": "0.104150"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-05-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "147.240000",
+        "avg_ttc": "0.156160"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "343.900000",
+        "avg_ttc": "0.125580"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-06-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "147.240000",
+        "avg_ttc": "0.148520"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "343.900000",
+        "avg_ttc": "0.117890"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-07-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "152.460000",
+        "avg_ttc": "0.160540"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "360.790000",
+        "avg_ttc": "0.127660"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-08-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "152.460000",
+        "avg_ttc": "0.158480"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "360.790000",
+        "avg_ttc": "0.125580"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-09-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "152.460000",
+        "avg_ttc": "0.167570"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "360.790000",
+        "avg_ttc": "0.134740"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-10-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "152.460000",
+        "avg_ttc": "0.178320"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "360.790000",
+        "avg_ttc": "0.145570"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-11-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "152.460000",
+        "avg_ttc": "0.190270"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "360.790000",
+        "avg_ttc": "0.157600"
+      }
+    ]
+  },
+  {
+    "kind": "PRVG",
+    "name": "PRVG",
+    "date": "2026-12-01",
+    "source": "",
+    "import_file": "prvg.csv",
+    "rows": [
+      {
+        "option": "T1",
+        "abo_ttc": "152.460000",
+        "avg_ttc": "0.201550"
+      },
+      {
+        "option": "T2",
+        "abo_ttc": "360.790000",
+        "avg_ttc": "0.168960"
+      }
+    ]
+  }
+]

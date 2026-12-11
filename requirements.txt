@@ -1,0 +1,6 @@
+streamlit==1.67.0
+psycopg[binary]==3.3.9
+XlsxWriter==3.2.9
+reportlab>=4.2,<5
+
+Pillow>=10.1,<14
